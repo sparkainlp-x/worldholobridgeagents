@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "Worldholobridgeagents"
+type: software
+authors:
+  - family-names: "Brisson"
+    given-names: "Jean-François"
+    orcid: "https://orcid.org/0009-0000-9778-5374"
+    affiliation: "Spark AI NLP, Fredericton, New Brunswick, Canada"
+repository-code: "https://github.com/sparkainlp-x/worldholobridgeagents"
+version: 0.1.0
+abstract: "A small tool to test an idea honestly. https://notebook.google.com/notebook/302a912d-83d9-4121-99ac-8cc5f85db359?authuser=2. Research prototype. Zero external replication so far. FAILs and negative results are kept in the repository."
+keywords:
+  - "synthetic"
+  - "negative-results"
+  - "reproducible"
+  - "zero-external-replication"
