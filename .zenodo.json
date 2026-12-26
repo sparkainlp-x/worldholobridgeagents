@@ -1,0 +1,28 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "affiliation": "Spark AI NLP, Fredericton, New Brunswick, Canada",
+      "name": "Brisson, Jean-Fran\u00e7ois",
+      "orcid": "0009-0000-9778-5374"
+    }
+  ],
+  "description": "<p>A small tool to test an idea honestly. https://notebook.google.com/notebook/302a912d-83d9-4121-99ac-8cc5f85db359?authuser=2. Research prototype. Zero external replication so far. FAILs and negative results are kept in the repository.</p>",
+  "keywords": [
+    "synthetic",
+    "negative results",
+    "reproducible",
+    "zero external replication"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sparkainlp-x/worldholobridgeagents",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "title": "Worldholobridgeagents",
+  "upload_type": "software",
+  "version": "0.1.0"
+}
